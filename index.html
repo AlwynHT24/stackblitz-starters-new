@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plane Booking</title>
+  <style>
+    body {
+      background-color: #1e90ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 50px;
+      font-family: 'Courier New', Courier, monospace;
+    }
+    .button-row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 20px 0;
+    }
+    .btn {
+      padding: 20px 30px;
+      font-size: 24px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .btn-book {
+      background-color: yellow;
+    }
+    .btn-choose {
+      background-color: red;
+      color: white;
+    }
+    .airline-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      background-color: cyan;
+      margin: 10px auto;
+      max-width: 500px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .airline-row img {
+      width: 60px;
+      height: auto;
+    }
+    .airline-label {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    .airline-text {
+      flex: 1;
+      text-align: left;
+      font-size: 16px;
+      padding-left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Plane</h1>
+  <div class="button-row">
+    <button class="btn btn-book" onclick="alert('Go to booking page')">Book tickets</button>
+    <button class="btn btn-choose" onclick="alert('Go to airline page')">Choose airline</button>
+  </div>
+
+  <div class="airline-row">
+    <div class="airline-text">Emirates web booking</div>
+    <img src="emirates.png" alt="Emirates Logo" />
+    <div class="airline-label">Emirates</div>
+  </div>
+
+  <div class="airline-row">
+  <a>Qantas Book Online</a>
+    <img src="qantas.png" alt="Qantas Logo" />
+    <div class="airline-label">Qantas</div>
+  </div>
+
+  <div class="airline-row">
+    <div class="airline-text">Qatar Airways Book Online(OFFER)</div>
+    <img src="qatar.png" alt="Qatar Logo" />
+    <div class="airline-label">Qatar</div>
+  </div>
+
+  <div class="airline-row">
+    <div class="airline-text">Book online with Air India web</div>
+    <img src="airindia.png" alt="Air India Logo" />
+    <div class="airline-label">Air India</div>
+  </div>
+</body>
+</html>
